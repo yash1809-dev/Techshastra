@@ -45,25 +45,11 @@ export const sampleGalleryImages: GalleryImage[] = [
         created_at: 1738540800000,
     },
     {
-        id: "gallery-5",
-        title: "Technical Brainstorming",
-        description: "Engaging discussions on complex technical challenges.",
-        image_url: "/gallery/DSC_0018.JPG",
-        created_at: 1738800000000,
-    },
-    {
         id: "gallery-6",
         title: "Lab Experiments",
         description: "Deep dive into research and development.",
         image_url: "/gallery/DSC_0024.JPG",
         created_at: 1739059200000,
-    },
-    {
-        id: "gallery-7",
-        title: "Prototype Testing",
-        description: "Validating ideas through rigorous testing.",
-        image_url: "/gallery/DSC_0027.JPG",
-        created_at: 1739318400000,
     },
     {
         id: "gallery-8",
